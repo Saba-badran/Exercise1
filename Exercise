@@ -1,0 +1,17 @@
+
+fruits = ["Strawberry", "Banana", "Kiwi", "Apple", "Orange"]
+print("My fav fruits list:", fruits)
+
+print(" The First fruit:", fruits[0])
+print(" The Last fruit:", fruits[-1])
+
+
+fruits[1] = "Mango"
+fruits.insert(2, "Watermelon")
+
+fname = input("Enter a fruit  name  : ")
+check = fruits.count(fname) != 0
+print(check)
+
+fruits.sort()
+print("Sorted fruits list:", fruits)
